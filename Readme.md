@@ -11,6 +11,7 @@ Este repositorio sirve para probar cosas
 
 # Muere Stann Lee
 
-El creador de **Marvel**  Comics _falleció_  el día *12 de noviembre de 2018*
+El creador de **Marvel**  Cómics _falleció_  el día *12 de noviembre de 2018*
 
->La Nacion 
+>La Nación 
+
